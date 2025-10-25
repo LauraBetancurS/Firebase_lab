@@ -1,0 +1,65 @@
+# ===========================
+# 📦 Node & Dependencies
+# ===========================
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===========================
+# ⚙️ Environment & Secrets
+# ===========================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+firebase-debug.log
+
+# ===========================
+# 🧰 Build & Temp files
+# ===========================
+dist/
+build/
+.temp/
+.cache/
+*.log
+*.tmp
+
+# ===========================
+# 💅 IDE & OS Specific
+# ===========================
+# VSCode
+.vscode/
+# MacOS
+.DS_Store
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ===========================
+# 🧪 Testing / Coverage
+# ===========================
+coverage/
+*.lcov
+
+# ===========================
+# 🖼️ Design / Generated assets
+# ===========================
+*.psd
+*.ai
+*.sketch
+*.fig
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# ===========================
+# 🔥 Firebase Emulators / Tools
+# ===========================
+.firebase/
+firestore-debug.log
+storage-debug.log

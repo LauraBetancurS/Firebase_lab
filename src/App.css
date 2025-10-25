@@ -1,0 +1,155 @@
+/* 🌸 Global Girly Pink App Style 🌸 */
+
+:root {
+  --pink-light: #ffe4ec;
+  --pink: #ffb6c1;
+  --hotpink: #ff69b4;
+  --rose: #ff8fb1;
+  --white: #fff;
+  --gray: #444;
+  --radius: 18px;
+  --shadow: 0 8px 24px rgba(255, 105, 180, 0.25);
+  --transition: all 0.25s ease;
+}
+
+body {
+  background: linear-gradient(180deg, var(--pink-light), #fff0f5);
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  color: var(--gray);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  /* Center everything */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1, h2, h3 {
+  color: var(--hotpink);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* 🎀 Card-style containers (Home, Register, Login, Cart) */
+.container, .cart, .form-container {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 40px 50px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  border: 2px solid var(--pink);
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* 💗 Buttons */
+button {
+  background: linear-gradient(90deg, var(--pink), var(--hotpink));
+  color: var(--white);
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 6px;
+  transition: var(--transition);
+  box-shadow: 0 6px 14px rgba(255, 105, 180, 0.3);
+}
+
+button:hover {
+  transform: scale(1.07);
+  background: var(--hotpink);
+  box-shadow: 0 8px 22px rgba(255, 105, 180, 0.5);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* 🌷 Inputs */
+input {
+  width: 85%;
+  padding: 12px 16px;
+  border-radius: 999px;
+  border: 2px solid var(--pink);
+  margin: 8px 0;
+  outline: none;
+  font-size: 1rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+input:focus {
+  border-color: var(--hotpink);
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.3);
+}
+
+/* 🛒 Product cards on Home */
+.product-card, .cart-item {
+  background: var(--pink-light);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 12px auto;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--pink);
+  transition: var(--transition);
+}
+
+.product-card:hover, .cart-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(255, 105, 180, 0.35);
+}
+
+/* 🧮 Totals and highlights */
+.total {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--hotpink);
+  margin-top: 20px;
+}
+
+/* ✨ Empty state */
+.empty {
+  text-align: center;
+  color: var(--hotpink);
+  font-weight: 500;
+  font-size: 1.1rem;
+  background: var(--pink-light);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* 🪞 Smooth fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 640px) {
+  .container, .cart, .form-container {
+    padding: 24px 18px;
+  }
+
+  input {
+    width: 100%;
+  }
+}
